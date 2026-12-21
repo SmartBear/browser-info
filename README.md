@@ -74,6 +74,7 @@ Use Node.js 26.13.0 LTS, pinned in `.nvmrc` and used by CI:
 ```sh
 nvm install
 nvm use
+npm install -g npm@12.2.3
 npm ci
 npm run lint
 npm test
