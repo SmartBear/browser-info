@@ -69,7 +69,7 @@ For browser script tags, use the UMD embed bundle:
 
 ## Development
 
-Use Node.js 26.13.0 LTS, pinned in `.nvmrc` and used by CI:
+Use Node.js 26.15.1, pinned in `.nvmrc` and used by CI:
 
 ```sh
 nvm install

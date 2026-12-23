@@ -63,13 +63,13 @@
   "homepage": "https://github.com/SmartBear/browser-info#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@rollup/plugin-terser": "^1.0.2",
+    "@rollup/plugin-terser": "^1.1.0",
     "c8": "^12.0.0",
     "chai": "^6.3.0",
-    "eslint": "^10.16.0",
-    "globals": "^17.15.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "mocha": "^12.0.3",
-    "rollup": "^4.69.3",
+    "rollup": "^5.2.1",
     "rollup-plugin-delete": "^3.0.2"
   },
   "allowScripts": {
